@@ -1,0 +1,7 @@
+streamlit
+rank-bm25
+transformers
+torch
+accelerate
+sentencepiece
+protobuf

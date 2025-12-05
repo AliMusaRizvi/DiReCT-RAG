@@ -1,0 +1,21 @@
+# Ignore Virtual Environment (Very Important)
+.venv/
+venv/
+env/
+
+# Ignore Python Cache
+__pycache__/
+*.py[cod]
+
+# Ignore IDE settings
+.idea/
+.vscode/
+
+# Ignore System Files
+.DS_Store
+
+# --- DATA FOLDERS ---
+# Usually, we ignore data folders.
+# If you are SURE you want to upload the mimic folder, leave this blank.
+# If you decide NOT to upload the data later, uncomment the line below:
+# mimic-iv-ext-direct-1.0.0/
